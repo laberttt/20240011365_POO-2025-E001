@@ -1,0 +1,13 @@
+Como eu usei a LLM (anotações simples)
+
+Usei para tirar dúvidas de como organizar as classes (Produto, ItemVenda e CaixaCantina).
+
+Usei para confirmar onde colocar as validações (código, nome, preço e estoque).
+
+Usei para revisar as regras da venda (não vender acima do estoque e só baixar o estoque no fechamento).
+
+Usei para entender como deixar o projeto só com arquivos .cpp (sem .h) e como compilar sem dar erro.
+
+Usei para sugestões de testes rápidos (cadastro inválido, código repetido, quantidade maior que o estoque, etc.).
+
+No final, eu revisei tudo e ajustei os comentários do código para explicar as decisões e regras de negócio.
